@@ -2,7 +2,7 @@ Welcome to the guten wiki!
 
 Here are some examples of how to use guten and their outputs.
 
-1.) Colored text.
+1.) Colored text.</n>
 `
 	cin.get();
 	return 0;
