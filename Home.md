@@ -1,8 +1,9 @@
 Welcome to the guten wiki!
 
 Here are some examples of how to use guten and their outputs.
+All outputs are printed as characters to a terminal.
 
-1.) Colored text.
+1.) Print text in color.
 
 ```
 #include <iostream>
@@ -25,9 +26,16 @@ int main()
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%201.png)
 
-2.) Change color character by character
+2.) Set output color character by character
 ```
+#include <iostream>
 
+#include <Guten/guten.hpp>
+
+using namespace std;
+
+int main()
+{
 	cout << guten::color::red << 'C'			// Set foreground color to red
 		<< guten::color::lightred << 'o'		// Set foreground color to lightred
 		<< guten::color::yellow << 'l'			// Set foreground color to yellow
@@ -63,16 +71,40 @@ int main()
 	cout << c << 'n';							 
 	
 	cout << guten::color::white << "!!!" << endl; // Set terminal color back to white on black
+	
+	cin.get();
+	return 0;
+}
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%202.png)
 
 ```
-guten::color::printAllColors();
+#include <iostream>
+
+#include <Guten/guten.hpp>
+
+using namespace std;
+
+int main()
+{
+	guten::color::printAllColors();
+
+	cin.get();
+	return 0;
+}
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%203.png)
 
 ```
-// Create a Checkerboard object
+#include <iostream>
+
+#include <Guten/guten.hpp>
+
+using namespace std;
+
+int main()
+{
+	// Create a Checkerboard object
 	guten::boards::CheckerBoard board;
 
 	// Draw board background
@@ -116,5 +148,10 @@ guten::color::printAllColors();
 
 	// Print board to terminal (optional: indent 4 times)
 	board.print(4);
+	
+	cin.get();
+	return 0;
+}
+
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Chess%20Board.png)
