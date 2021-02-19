@@ -78,6 +78,7 @@ int main()
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%202.png)
 
+3.) Print all available colors and their names
 ```
 #include <iostream>
 
@@ -95,6 +96,7 @@ int main()
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%203.png)
 
+4.) Print elaborate outputs like chessboards. 
 ```
 #include <iostream>
 
