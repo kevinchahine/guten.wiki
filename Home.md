@@ -21,5 +21,6 @@ int main()
 
 	cin.get();
 	return 0;
-}```
+}
+```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text.png)
