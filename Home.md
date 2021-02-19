@@ -11,7 +11,7 @@ using namespace std;
 
 int main()
 {
-        // Change terminal's forground color, then print some text
+// Change terminal's forground color, then print some text
 	cout << guten::color::red << "=============" << endl	// print in red
 		<< guten::color::green << "=== Guten ===" << endl	// print in green
 		<< guten::color::blue << "=============" << endl	// print in blue
