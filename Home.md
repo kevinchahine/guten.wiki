@@ -96,7 +96,7 @@ int main()
 ```
 ![](https://github.com/kevinchahine/guten/blob/stable/Wiki/Colored%20Text%203.png)
 
-4.) Print elaborate outputs like chessboards. 
+4.) Print elaborate outputs like chess boards. 
 ```
 #include <iostream>
 
