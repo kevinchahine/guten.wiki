@@ -55,14 +55,14 @@ int main()
 	guten::color::Color c;
 	c.setfg(guten::color::white);				// Set objects foreground color to white
 	
-	c.setbg(guten::color::red);					// Set objects background color to red
-	cout << c << 'G';							// Stream color and 'G'
+	c.setbg(guten::color::red);				// Set objects background color to red
+	cout << c << 'G';					// Stream color and 'G'
 												 
 	c.setbg(guten::color::yellow);				// Set objects background color to yellow
-	cout << c << 'u';							// Stream color and 'u'
+	cout << c << 'u';					// Stream color and 'u'
 												 
 	c.setbg(guten::color::green);				// Set objects background color to green
-	cout << c << 't';							// You get the idea
+	cout << c << 't';					// You get the idea
 												 
 	c.setbg(guten::color::cyan);				// Set objects background color to cyan
 	cout << c << 'e';							
@@ -70,7 +70,7 @@ int main()
 	c.setbg(guten::color::blue);				// Set objects background color to blue
 	cout << c << 'n';							 
 	
-	cout << guten::color::white << "!!!" << endl; // Set terminal color back to white on black
+	cout << guten::color::white << "!!!" << endl; 		// Set terminal color back to white on black
 	
 	cin.get();
 	return 0;
@@ -108,9 +108,9 @@ int main()
 	guten::boards::CheckerBoard board;
 
 	// Draw board background
-	board.drawBackground();
+	board.drawBackground();    // Needs to be done before placing pieces.
 
-	// Place Dark Pieces on board
+	// Place Dark Pieces on board. False means pieces are dark.
 	board.placePiece('R', guten::Point{ 0, 0 }, false);
 	board.placePiece('N', guten::Point{ 0, 1 }, false);
 	board.placePiece('B', guten::Point{ 0, 2 }, false);
@@ -128,7 +128,7 @@ int main()
 	board.placePiece('p', guten::Point{ 1, 6 }, false);
 	board.placePiece('p', guten::Point{ 1, 7 }, false);
 	
-	// Place Light Pieces
+	// Place Light Pieces. True means pieces are light.
 	board.placePiece('R', guten::Point{ 7, 0 }, true);
 	board.placePiece('N', guten::Point{ 7, 1 }, true);
 	board.placePiece('B', guten::Point{ 7, 2 }, true);
