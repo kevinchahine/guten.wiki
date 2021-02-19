@@ -14,10 +14,11 @@ using namespace std;
 int main()
 {
 	// Change terminal's forground color, then print some text
-	cout << guten::color::red << "=============" << endl	// print in red
+	cout << guten::color::red << "=============" << endl		// print in red
 		<< guten::color::green << "=== Guten ===" << endl	// print in green
 		<< guten::color::blue << "=============" << endl	// print in blue
 		<< endl;
+
 	cin.get();
 	return 0;
 }```
